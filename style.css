@@ -1,0 +1,253 @@
+/* Google Fonts Setup Already Included */
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #f8f9fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+nav ul li a:hover {
+  color: #0a74ff;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 5%;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background: #0a74ff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-image i {
+  font-size: 220px;
+  color: #0a74ff;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 5%;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.feature {
+  width: 300px;
+  text-align: center;
+}
+
+.feature i {
+  margin-bottom: 15px;
+  color: #0a74ff;
+}
+
+/* How It Works */
+.how-it-works {
+  display: flex;
+  padding: 80px 5%;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.how-it-works-image {
+  flex: 1;
+  min-height: 300px;
+  background: url('https://via.placeholder.com/500') center/cover no-repeat;
+  border-radius: 10px;
+}
+
+.how-it-works-text {
+  flex: 1;
+}
+
+.how-it-works-text h2 {
+  margin-bottom: 10px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 5%;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.testimonial {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 310px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  gap: 15px;
+}
+
+/* EARLY ACCESS */
+.early-access {
+  text-align: center;
+  padding: 60px 5%;
+  background: #0a74ff;
+  color: white;
+}
+
+.early-access input {
+  width: 280px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 10px;
+}
+
+.early-access button {
+  padding: 10px 20px;
+  background: white;
+  color: #0a74ff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #1c1c1c;
+  color: white;
+  padding: 40px 5%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* ---------------------- */
+/* RESPONSIVE MEDIA QUERIES */
+/* ---------------------- */
+
+/* Tablets & Small Screens */
+@media (max-width: 992px) {
+  .hero {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-image {
+    margin-top: 30px;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+  header {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-image i {
+    font-size: 150px;
+  }
+
+  .early-access input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .early-access button {
+    width: 100%;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
